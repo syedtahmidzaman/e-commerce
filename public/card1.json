@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Bluetooth Headphones",
+    "image": "https://i.postimg.cc/8s837Kf4/at8-black-500x500.webp",
+    "price": "$59.99",
+    "description": "High quality wireless headphones with noise cancellation.",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch Series 8",
+    "image": "https://i.postimg.cc/gkWbkjyp/image.png",
+    "price": "$129.99",
+    "description": "Fitness tracking smartwatch with heart rate monitor.",
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "title": "Gaming Mouse RGB",
+    "image": "https://i.postimg.cc/QddPHTHg/image.png",
+    "price": "$25.99",
+    "description": "Ergonomic gaming mouse with customizable RGB lights.",
+    "rating": 4.4
+  },
+  {
+    "id": 4,
+    "title": "Mechanical Keyboard",
+    "image": "https://i.postimg.cc/vZTqQwN7/image.png",
+    "price": "$79.99",
+    "description": "Durable mechanical keyboard with blue switches.",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "title": "4K Ultra HD Monitor",
+    "image": "https://i.postimg.cc/0yzfTd65/image.png",
+    "price": "$299.99",
+    "description": "27 inch 4K monitor with ultra clear display.",
+    "rating": 4.7
+  },
+  {
+    "id": 6,
+    "title": "Portable Bluetooth Speaker",
+    "image": "https://i.postimg.cc/3r9FWbpc/image.png",
+    "price": "$39.99",
+    "description": "Compact speaker with powerful bass and long battery.",
+    "rating": 4.2
+  },
+  {
+    "id": 7,
+    "title": "Laptop Backpack",
+    "image": "https://i.postimg.cc/RhbtdyLJ/image.png",
+    "price": "$34.99",
+    "description": "Waterproof backpack suitable for laptops up to 15.6 inch.",
+    "rating": 4.3
+  },
+  {
+    "id": 8,
+    "title": "USB-C Fast Charger",
+    "image": "https://i.postimg.cc/1tvVR2Tj/image.png",
+    "price": "$19.99",
+    "description": "Fast charging USB-C adapter for smartphones and tablets.",
+    "rating": 4.4
+  },
+  {
+    "id": 9,
+    "title": "Wireless Earbuds",
+    "image": "https://i.postimg.cc/rpcD1q2t/image.png",
+    "price": "$49.99",
+    "description": "True wireless earbuds with clear sound and deep bass.",
+    "rating": 4.5
+  },
+  {
+    "id": 10,
+    "title": "HD Webcam",
+    "image": "https://i.postimg.cc/zBQDcr48/image.png",
+    "price": "$45.99",
+    "description": "1080p HD webcam perfect for streaming and meetings.",
+    "rating": 4.1
+  },
+  {
+    "id": 11,
+    "title": "External SSD 1TB",
+    "image": "https://i.postimg.cc/jdPNPgnG/image.png",
+    "price": "$149.99",
+    "description": "High speed portable SSD with 1TB storage.",
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "title": "Smartphone Tripod",
+    "image": "https://i.postimg.cc/gjC6ZRKf/image.png",
+    "price": "$18.99",
+    "description": "Flexible tripod stand for smartphones and cameras.",
+    "rating": 4.2
+  },
+  {
+    "id": 13,
+    "title": "LED Ring Light",
+    "image": "https://i.postimg.cc/d05k9gBy/image.png",
+    "price": "$29.99",
+    "description": "Perfect lighting for streaming, video calls and photography.",
+    "rating": 4.4
+  },
+  {
+    "id": 14,
+    "title": "Fitness Resistance Bands",
+    "image": "https://i.postimg.cc/CL8PdpCf/image.png",
+    "price": "$15.99",
+    "description": "Set of 5 resistance bands for full body workout.",
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "title": "Portable Projector",
+    "image": "https://i.postimg.cc/KckQshWm/image.png",
+    "price": "$199.99",
+    "description": "Mini projector for home theater and presentations.",
+    "rating": 4.5
+  },
+  {
+    "id": 16,
+    "title": "Wireless Charging Pad",
+    "image": "https://i.postimg.cc/3wxFXspr/image.png",
+    "price": "$22.99",
+    "description": "Fast wireless charging pad compatible with smartphones.",
+    "rating": 4.2
+  },
+  {
+    "id": 17,
+    "title": "Laptop Cooling Pad",
+    "image": "https://i.postimg.cc/dVq2Fb50/image.png",
+    "price": "$27.99",
+    "description": "Cooling pad with 3 fans for laptops up to 17 inch.",
+    "rating": 4.3
+  },
+  {
+    "id": 18,
+    "title": "Noise Cancelling Headset",
+    "image": "https://i.postimg.cc/xdXbTnMG/image.png",
+    "price": "$89.99",
+    "description": "Over-ear headset with active noise cancellation.",
+    "rating": 4.6
+  },
+  {
+    "id": 19,
+    "title": "Smart Home Light",
+    "image": "https://i.postimg.cc/28H6qgz4/image.png",
+    "price": "$12.99",
+    "description": "WiFi enabled smart bulb with color changing options.",
+    "rating": 4.4
+  },
+  {
+    "id": 20,
+    "title": "Electric Kettle",
+    "image": "https://i.postimg.cc/Dz48353v/image.png",
+    "price": "$29.99",
+    "description": "1.7L stainless steel electric kettle with auto shut-off.",
+    "rating": 4.5
+  }
+]
